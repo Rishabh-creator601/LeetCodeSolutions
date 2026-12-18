@@ -30,6 +30,7 @@
 | [0050-powx-n](https://github.com/Rishabh-creator601/LeetCodeSolutions/tree/main/0050-powx-n/) | Medium |
 | [0066-plus-one](https://github.com/Rishabh-creator601/LeetCodeSolutions/tree/main/0066-plus-one/) | Easy |
 | [0069-sqrtx](https://github.com/Rishabh-creator601/LeetCodeSolutions/tree/main/0069-sqrtx/) | Easy |
+| [0231-power-of-two](https://github.com/Rishabh-creator601/LeetCodeSolutions/tree/main/0231-power-of-two/) | Easy |
 | [0509-fibonacci-number](https://github.com/Rishabh-creator601/LeetCodeSolutions/tree/main/0509-fibonacci-number/) | Easy |
 | [2485-find-the-pivot-integer](https://github.com/Rishabh-creator601/LeetCodeSolutions/tree/main/2485-find-the-pivot-integer/) | Easy |
 ## String
@@ -48,6 +49,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0050-powx-n](https://github.com/Rishabh-creator601/LeetCodeSolutions/tree/main/0050-powx-n/) | Medium |
+| [0231-power-of-two](https://github.com/Rishabh-creator601/LeetCodeSolutions/tree/main/0231-power-of-two/) | Easy |
 | [0509-fibonacci-number](https://github.com/Rishabh-creator601/LeetCodeSolutions/tree/main/0509-fibonacci-number/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
@@ -90,4 +92,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0509-fibonacci-number](https://github.com/Rishabh-creator601/LeetCodeSolutions/tree/main/0509-fibonacci-number/) | Easy |
+## Bit Manipulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0231-power-of-two](https://github.com/Rishabh-creator601/LeetCodeSolutions/tree/main/0231-power-of-two/) | Easy |
 <!---LeetCode Topics End-->
