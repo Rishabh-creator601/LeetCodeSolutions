@@ -8,14 +8,11 @@ public:
         for(int i = 0; i < nums.size(); i++){
             
             dict[nums[i]] +=  1;
+            if(dict[nums[i]] >  1){
+                flag = true;
+                break;
+            }
 
-        }
-
-        for(auto it :  dict){
-           if(it.second >  1){
-            flag = true;
-            break; 
-           }
         }
 
         return flag;
