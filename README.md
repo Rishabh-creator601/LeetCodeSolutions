@@ -12,6 +12,7 @@
 | [0088-merge-sorted-array](https://github.com/Rishabh-creator601/LeetCodeSolutions/tree/main/0088-merge-sorted-array/) | Easy |
 | [0217-contains-duplicate](https://github.com/Rishabh-creator601/LeetCodeSolutions/tree/main/0217-contains-duplicate/) | Easy |
 | [0287-find-the-duplicate-number](https://github.com/Rishabh-creator601/LeetCodeSolutions/tree/main/0287-find-the-duplicate-number/) | Medium |
+| [0349-intersection-of-two-arrays](https://github.com/Rishabh-creator601/LeetCodeSolutions/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Rishabh-creator601/LeetCodeSolutions/tree/main/0448-find-all-numbers-disappeared-in-an-array/) | Easy |
 | [0485-max-consecutive-ones](https://github.com/Rishabh-creator601/LeetCodeSolutions/tree/main/0485-max-consecutive-ones/) | Easy |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Rishabh-creator601/LeetCodeSolutions/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
@@ -24,6 +25,7 @@
 | [0001-two-sum](https://github.com/Rishabh-creator601/LeetCodeSolutions/tree/main/0001-two-sum/) | Easy |
 | [0013-roman-to-integer](https://github.com/Rishabh-creator601/LeetCodeSolutions/tree/main/0013-roman-to-integer/) | Easy |
 | [0217-contains-duplicate](https://github.com/Rishabh-creator601/LeetCodeSolutions/tree/main/0217-contains-duplicate/) | Easy |
+| [0349-intersection-of-two-arrays](https://github.com/Rishabh-creator601/LeetCodeSolutions/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Rishabh-creator601/LeetCodeSolutions/tree/main/0448-find-all-numbers-disappeared-in-an-array/) | Easy |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Rishabh-creator601/LeetCodeSolutions/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 ## Math
@@ -66,6 +68,7 @@
 | [0088-merge-sorted-array](https://github.com/Rishabh-creator601/LeetCodeSolutions/tree/main/0088-merge-sorted-array/) | Easy |
 | [0125-valid-palindrome](https://github.com/Rishabh-creator601/LeetCodeSolutions/tree/main/0125-valid-palindrome/) | Easy |
 | [0287-find-the-duplicate-number](https://github.com/Rishabh-creator601/LeetCodeSolutions/tree/main/0287-find-the-duplicate-number/) | Medium |
+| [0349-intersection-of-two-arrays](https://github.com/Rishabh-creator601/LeetCodeSolutions/tree/main/0349-intersection-of-two-arrays/) | Easy |
 ## String Matching
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -77,12 +80,14 @@
 | [0035-search-insert-position](https://github.com/Rishabh-creator601/LeetCodeSolutions/tree/main/0035-search-insert-position/) | Easy |
 | [0069-sqrtx](https://github.com/Rishabh-creator601/LeetCodeSolutions/tree/main/0069-sqrtx/) | Easy |
 | [0287-find-the-duplicate-number](https://github.com/Rishabh-creator601/LeetCodeSolutions/tree/main/0287-find-the-duplicate-number/) | Medium |
+| [0349-intersection-of-two-arrays](https://github.com/Rishabh-creator601/LeetCodeSolutions/tree/main/0349-intersection-of-two-arrays/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0075-sort-colors](https://github.com/Rishabh-creator601/LeetCodeSolutions/tree/main/0075-sort-colors/) | Medium |
 | [0088-merge-sorted-array](https://github.com/Rishabh-creator601/LeetCodeSolutions/tree/main/0088-merge-sorted-array/) | Easy |
 | [0217-contains-duplicate](https://github.com/Rishabh-creator601/LeetCodeSolutions/tree/main/0217-contains-duplicate/) | Easy |
+| [0349-intersection-of-two-arrays](https://github.com/Rishabh-creator601/LeetCodeSolutions/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Rishabh-creator601/LeetCodeSolutions/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 | [1502-can-make-arithmetic-progression-from-sequence](https://github.com/Rishabh-creator601/LeetCodeSolutions/tree/main/1502-can-make-arithmetic-progression-from-sequence/) | Easy |
 ## Divide and Conquer
