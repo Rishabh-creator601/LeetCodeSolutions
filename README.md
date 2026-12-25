@@ -10,6 +10,7 @@
 | [0066-plus-one](https://github.com/Rishabh-creator601/LeetCodeSolutions/tree/main/0066-plus-one/) | Easy |
 | [0075-sort-colors](https://github.com/Rishabh-creator601/LeetCodeSolutions/tree/main/0075-sort-colors/) | Medium |
 | [0088-merge-sorted-array](https://github.com/Rishabh-creator601/LeetCodeSolutions/tree/main/0088-merge-sorted-array/) | Easy |
+| [0136-single-number](https://github.com/Rishabh-creator601/LeetCodeSolutions/tree/main/0136-single-number/) | Easy |
 | [0217-contains-duplicate](https://github.com/Rishabh-creator601/LeetCodeSolutions/tree/main/0217-contains-duplicate/) | Easy |
 | [0287-find-the-duplicate-number](https://github.com/Rishabh-creator601/LeetCodeSolutions/tree/main/0287-find-the-duplicate-number/) | Medium |
 | [0349-intersection-of-two-arrays](https://github.com/Rishabh-creator601/LeetCodeSolutions/tree/main/0349-intersection-of-two-arrays/) | Easy |
@@ -113,6 +114,7 @@
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0136-single-number](https://github.com/Rishabh-creator601/LeetCodeSolutions/tree/main/0136-single-number/) | Easy |
 | [0231-power-of-two](https://github.com/Rishabh-creator601/LeetCodeSolutions/tree/main/0231-power-of-two/) | Easy |
 | [0287-find-the-duplicate-number](https://github.com/Rishabh-creator601/LeetCodeSolutions/tree/main/0287-find-the-duplicate-number/) | Medium |
 ## Pigeonhole Principle
