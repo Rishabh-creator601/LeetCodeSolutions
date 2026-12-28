@@ -147,4 +147,5 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0175-combine-two-tables](https://github.com/Rishabh-creator601/LeetCodeSolutions/tree/main/0175-combine-two-tables/) | Easy |
+| [0596-classes-with-at-least-5-students](https://github.com/Rishabh-creator601/LeetCodeSolutions/tree/main/0596-classes-with-at-least-5-students/) | Easy |
 <!---LeetCode Topics End-->
