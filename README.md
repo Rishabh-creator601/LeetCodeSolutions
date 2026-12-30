@@ -56,10 +56,12 @@
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Rishabh-creator601/LeetCodeSolutions/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
 | [0043-multiply-strings](https://github.com/Rishabh-creator601/LeetCodeSolutions/tree/main/0043-multiply-strings/) | Medium |
 | [0125-valid-palindrome](https://github.com/Rishabh-creator601/LeetCodeSolutions/tree/main/0125-valid-palindrome/) | Easy |
+| [1910-remove-all-occurrences-of-a-substring](https://github.com/Rishabh-creator601/LeetCodeSolutions/tree/main/1910-remove-all-occurrences-of-a-substring/) | Medium |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0043-multiply-strings](https://github.com/Rishabh-creator601/LeetCodeSolutions/tree/main/0043-multiply-strings/) | Medium |
+| [1910-remove-all-occurrences-of-a-substring](https://github.com/Rishabh-creator601/LeetCodeSolutions/tree/main/1910-remove-all-occurrences-of-a-substring/) | Medium |
 | [1929-concatenation-of-array](https://github.com/Rishabh-creator601/LeetCodeSolutions/tree/main/1929-concatenation-of-array/) | Easy |
 ## Recursion
 | Problem Name | Difficulty |
@@ -158,4 +160,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Rishabh-creator601/LeetCodeSolutions/tree/main/0852-peak-index-in-a-mountain-array/) | Medium |
+## Stack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1910-remove-all-occurrences-of-a-substring](https://github.com/Rishabh-creator601/LeetCodeSolutions/tree/main/1910-remove-all-occurrences-of-a-substring/) | Medium |
 <!---LeetCode Topics End-->
