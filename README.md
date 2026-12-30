@@ -56,6 +56,7 @@
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Rishabh-creator601/LeetCodeSolutions/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
 | [0043-multiply-strings](https://github.com/Rishabh-creator601/LeetCodeSolutions/tree/main/0043-multiply-strings/) | Medium |
 | [0125-valid-palindrome](https://github.com/Rishabh-creator601/LeetCodeSolutions/tree/main/0125-valid-palindrome/) | Easy |
+| [0151-reverse-words-in-a-string](https://github.com/Rishabh-creator601/LeetCodeSolutions/tree/main/0151-reverse-words-in-a-string/) | Medium |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/Rishabh-creator601/LeetCodeSolutions/tree/main/1910-remove-all-occurrences-of-a-substring/) | Medium |
 ## Simulation
 | Problem Name | Difficulty |
@@ -78,6 +79,7 @@
 | [0075-sort-colors](https://github.com/Rishabh-creator601/LeetCodeSolutions/tree/main/0075-sort-colors/) | Medium |
 | [0088-merge-sorted-array](https://github.com/Rishabh-creator601/LeetCodeSolutions/tree/main/0088-merge-sorted-array/) | Easy |
 | [0125-valid-palindrome](https://github.com/Rishabh-creator601/LeetCodeSolutions/tree/main/0125-valid-palindrome/) | Easy |
+| [0151-reverse-words-in-a-string](https://github.com/Rishabh-creator601/LeetCodeSolutions/tree/main/0151-reverse-words-in-a-string/) | Medium |
 | [0287-find-the-duplicate-number](https://github.com/Rishabh-creator601/LeetCodeSolutions/tree/main/0287-find-the-duplicate-number/) | Medium |
 | [0349-intersection-of-two-arrays](https://github.com/Rishabh-creator601/LeetCodeSolutions/tree/main/0349-intersection-of-two-arrays/) | Easy |
 ## String Matching
